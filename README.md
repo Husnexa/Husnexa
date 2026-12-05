@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Husnexa/Husnexa-Downloader/main/husnexa_logo.png" width="120" alt="Husnexa logo">
+<img src="https://raw.githubusercontent.com/Husnexa/Husnexa-Media-Downloader/main/husnexa_logo.png" width="120" alt="Husnexa logo">
 
 # M.Husnan (Husnexa)
 
@@ -27,11 +27,11 @@ A live Windows system monitor with a taskbar widget. CPU, memory, every disk, ev
 
 ---
 
-### [Husnexa Media Downloader](https://github.com/Husnexa/Husnexa-Downloader)
+### [Husnexa Media Downloader](https://github.com/Husnexa/Husnexa-Media-Downloader)
 
 A free Windows app for downloading video and audio from many sites, with a liquid-glass interface. Supports playlists, bulk lists, a download queue and a one-click yt-dlp update.
 
-[Download latest release](https://github.com/Husnexa/Husnexa-Downloader/releases/latest) | [Source code](https://github.com/Husnexa/Husnexa-Downloader)
+[Download latest release](https://github.com/Husnexa/Husnexa-Media-Downloader/releases/latest) | [Source code](https://github.com/Husnexa/Husnexa-Media-Downloader)
 
 ## Tech
 
