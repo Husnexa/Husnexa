@@ -1,84 +1,41 @@
 <div align="center">
 
-<img src="assets/hx_logo.png" width="160" alt="Husnexa HX logo">
+<img src="assets/hx_logo.png" width="140" alt="Husnexa HX logo">
 
-# M. Husnan · Husnexa
+## Hi, I'm Husnan
 
-### Building practical Windows and Android software with thoughtful, easy-to-use interfaces.
-
-[![C#](https://img.shields.io/badge/C%23-.NET%208-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)](https://kotlinlang.org/)
-[![Windows](https://img.shields.io/badge/Windows-0078D4?style=flat&logo=windows&logoColor=white)](https://www.microsoft.com/windows)
-[![Android](https://img.shields.io/badge/Android-34A853?style=flat&logo=android&logoColor=white)](https://www.android.com/)
+Independent developer building practical Windows and Android apps with clean, easy-to-use interfaces.
 
 </div>
 
 ---
 
-I design and build Windows and Android applications across system monitoring, networking, privacy, and media tools. I care about making useful software clear, responsive, and approachable.
+### 🖥️ Windows apps
 
-## Windows apps
+<img src="assets/icons/live-gauge.png" width="24" align="center"> &nbsp;[**Live Gauge**](https://github.com/Husnexa/Husnexa-Live-Gauge) &nbsp;System monitor with a taskbar widget &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Live-Gauge?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Live-Gauge/stargazers)
 
-### [Husnexa Live Gauge](https://github.com/Husnexa/Husnexa-Live-Gauge)
-A real-time Windows system monitor with a customizable taskbar widget. Tracks CPU, memory, disks, network, graphics, and hardware sensors.
+<img src="assets/icons/media-downloader.png" width="24" align="center"> &nbsp;[**Media Downloader**](https://github.com/Husnexa/Husnexa-Media-Downloader) &nbsp;Video and audio downloader &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Media-Downloader?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Media-Downloader/stargazers)
 
-[View source](https://github.com/Husnexa/Husnexa-Live-Gauge) · [Latest release](https://github.com/Husnexa/Husnexa-Live-Gauge/releases/latest)
+<img src="assets/icons/compression-suite.png" width="24" align="center"> &nbsp;[**Media Compression Suite**](https://github.com/Husnexa/Husnexa-Media-Compression-Suite) &nbsp;Shrink video, images and audio &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Media-Compression-Suite?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Media-Compression-Suite/stargazers)
 
-### [Husnexa Media Downloader](https://github.com/Husnexa/Husnexa-Media-Downloader)
-A Windows video and audio downloader built around yt-dlp, with playlists, batch downloads, a queue, and browser-assisted sign-in for supported sites.
+<img src="assets/icons/captionit.png" width="24" align="center"> &nbsp;[**CaptionIt**](https://github.com/Husnexa/husnexa-captionit) &nbsp;Urdu, Punjabi and Arabic captions &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/husnexa-captionit?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/husnexa-captionit/stargazers)
 
-[View source](https://github.com/Husnexa/Husnexa-Media-Downloader) · [Latest release](https://github.com/Husnexa/Husnexa-Media-Downloader/releases/latest)
+<img src="assets/icons/net-control.png" width="24" align="center"> &nbsp;[**Net Control**](https://github.com/Husnexa/Husnexa-Net-Control) &nbsp;Block or speed-limit devices on your modem &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Net-Control?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Net-Control/stargazers)
 
-### [Husnexa Media Compression Suite](https://github.com/Husnexa/Husnexa-Media-Compression-Suite)
-A Windows desktop app for compressing video, image, and audio files, with format-specific controls and batch processing.
+<img src="assets/icons/share-shield.png" width="24" align="center"> &nbsp;[**Share Shield**](https://github.com/Husnexa/HusnexaShareShield) &nbsp;Hide private apps during screen sharing &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/HusnexaShareShield?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/HusnexaShareShield/stargazers)
 
-[View source](https://github.com/Husnexa/Husnexa-Media-Compression-Suite) · [Latest release](https://github.com/Husnexa/Husnexa-Media-Compression-Suite/releases/latest)
+<img src="assets/icons/clip-voice.png" width="24" align="center"> &nbsp;[**Clip Voice**](https://github.com/Husnexa/husnexa-clip-voice) &nbsp;Video to audio, noise removal and subtitles &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/husnexa-clip-voice?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/husnexa-clip-voice/stargazers)
 
-### [Husnexa CaptionIt](https://github.com/Husnexa/husnexa-captionit)
-A local-first video captioning studio for Urdu, Punjabi, and Arabic, with Nastaliq text and subtitle export.
+### 📱 Android apps
 
-[View source](https://github.com/Husnexa/husnexa-captionit) · [Latest release](https://github.com/Husnexa/husnexa-captionit/releases/latest)
+<img src="assets/icons/status-saver.png" width="24" align="center"> &nbsp;[**Video & Status Saver**](https://github.com/Husnexa/Husnexa-Video-Status-Saver) &nbsp;Save videos, music and WhatsApp statuses &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Video-Status-Saver?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Video-Status-Saver/stargazers)
 
-### [Husnexa Net Control](https://github.com/Husnexa/Husnexa-Net-Control)
-See the devices on your network and block or speed-limit them on a FiberHome (StormFiber) modem, plus Wi-Fi, speed test, and parental controls.
-
-[View source](https://github.com/Husnexa/Husnexa-Net-Control) · [Latest release](https://github.com/Husnexa/Husnexa-Net-Control/releases/latest)
-
-### [Husnexa Share Shield](https://github.com/Husnexa/HusnexaShareShield)
-Keeps WhatsApp, or any app you pick, blurred during screen sharing and remote-access sessions until you choose to show it.
-
-[View source](https://github.com/Husnexa/HusnexaShareShield) · [Latest release](https://github.com/Husnexa/HusnexaShareShield/releases/latest)
-
-### [Husnexa Clip Voice](https://github.com/Husnexa/husnexa-clip-voice)
-Turns video into audio, removes music and background noise, and creates transcripts and SRT subtitles, while staying gentle on the CPU and GPU.
-
-[View source](https://github.com/Husnexa/husnexa-clip-voice)
-
-## Android apps
-
-### [Husnexa Video & Status Saver](https://github.com/Husnexa/Husnexa-Video-Status-Saver)
-Download videos and music from YouTube, TikTok, Instagram, Snapchat, and 1000+ sites in full quality, and save WhatsApp statuses.
-
-[View source](https://github.com/Husnexa/Husnexa-Video-Status-Saver) · [Latest release](https://github.com/Husnexa/Husnexa-Video-Status-Saver/releases/latest)
-
-### [Husnexa Net Control for Android](https://github.com/Husnexa/Husnexa-Net-Control-Android)
-Control a FiberHome modem from your phone.
-
-[View source](https://github.com/Husnexa/Husnexa-Net-Control-Android) · [Latest release](https://github.com/Husnexa/Husnexa-Net-Control-Android/releases/latest)
-
-## Technologies
-
-**Desktop:** C#, .NET 8, WPF, Electron  
-**Mobile:** Kotlin, Android  
-**Media:** Python, yt-dlp, FFmpeg, Whisper  
-**Web:** TypeScript, React, JavaScript
+<img src="assets/icons/net-control-android.png" width="24" align="center"> &nbsp;[**Net Control for Android**](https://github.com/Husnexa/Husnexa-Net-Control-Android) &nbsp;Control your modem from your phone &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Net-Control-Android?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Net-Control-Android/stargazers)
 
 ---
 
 <div align="center">
 
-*Independent Windows and Android software by M. Husnan · Husnexa*
+**Built with** &nbsp;C# · .NET 8 · WPF · Python · Kotlin · TypeScript · React · Electron · FFmpeg · yt-dlp
 
 </div>
