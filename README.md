@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Husnexa/Husnexa-Media-Downloader/main/husnexa_logo.png" width="112" alt="Husnexa logo">
+<img src="assets/hx_logo.png" width="160" alt="Husnexa HX logo">
 
 # M. Husnan · Husnexa
 
-### Building practical Windows software with thoughtful, easy-to-use interfaces.
+### Building practical Windows and Android software with thoughtful, easy-to-use interfaces.
 
 [![C#](https://img.shields.io/badge/C%23-.NET%208-512BD4?style=flat&logo=dotnet&logoColor=white)](https://dotnet.microsoft.com/)
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
