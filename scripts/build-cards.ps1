@@ -20,6 +20,16 @@ $name = $d.name
 
 $bg = '#1a1b27'; $title = '#70a5fd'; $icon = '#bf91f3'; $text = '#38bdae'; $border = '#e4e2e2'
 
+# Every card is saved twice: <name>.svg (dark theme) and <name>-light.svg (light theme).
+$lightColors = [ordered]@{ '#1a1b27' = '#ffffff'; '#70a5fd' = '#0969da'; '#bf91f3' = '#8250df'; '#38bdae' = '#1a7f64'; '#e4e2e2' = '#d0d7de' }
+function Save-Card([string]$Name, [string]$Svg) {
+  $utf8 = New-Object Text.UTF8Encoding $false
+  [IO.File]::WriteAllText((Join-Path $OutDir "$Name.svg"), $Svg, $utf8)
+  $light = $Svg
+  foreach ($k in $lightColors.Keys) { $light = $light.Replace($k, $lightColors[$k]) }
+  [IO.File]::WriteAllText((Join-Path $OutDir "$Name-light.svg"), $light, $utf8)
+}
+
 # ---------- Stats card ----------
 $rows = @(
   @('Total Stars Earned:', $stars, 'M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z'),
@@ -63,7 +73,7 @@ $dash = [math]::Round($circ * $frac, 1)
 </g>
 </svg>
 "@)
-[IO.File]::WriteAllText((Join-Path $OutDir 'stats.svg'), $sb.ToString(), (New-Object Text.UTF8Encoding $false))
+Save-Card 'stats' $sb.ToString()
 
 # ---------- Contribution graph (last 31 days) ----------
 $all = @($cc.contributionCalendar.weeks.contributionDays)
@@ -101,7 +111,7 @@ $g = New-Object Text.StringBuilder
 <svg xmlns="http://www.w3.org/2000/svg" width="$W" height="$H" viewBox="0 0 $W $H" role="img" aria-label="$name's contribution graph">
 <style>.lb{font:13px 'Segoe UI',Ubuntu,Sans-Serif;fill:$title}.tt{font:600 20px 'Segoe UI',Ubuntu,Sans-Serif;fill:$title}</style>
 <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="$title" stop-opacity=".35"/><stop offset="1" stop-color="$title" stop-opacity=".02"/></linearGradient></defs>
-<rect width="$W" height="$H" rx="6" fill="$bg"/>
+<rect x="0.5" y="0.5" width="$($W-1)" height="$($H-1)" rx="6" fill="$bg" stroke="$border" stroke-opacity="0.6"/>
 <text x="$($W/2)" y="38" text-anchor="middle" class="tt">$name's Contribution Graph</text>
 "@)
 for ($v = 0; $v -le $top; $v += $step) {
@@ -117,7 +127,7 @@ foreach ($p in $pts) { [void]$g.Append("<circle cx=`"$($p.x)`" cy=`"$($p.y)`" r=
 $from = $pts[0].d.ToString('d MMM'); $to = $pts[-1].d.ToString('d MMM yyyy')
 [void]$g.Append("<text x=`"$($L+$pw/2)`" y=`"$($H-18)`" text-anchor=`"middle`" class=`"lb`">Days ($from - $to)</text>")
 [void]$g.Append("<text transform=`"translate(22,$($T+$ph/2)) rotate(-90)`" text-anchor=`"middle`" class=`"lb`">Contributions</text></svg>")
-[IO.File]::WriteAllText((Join-Path $OutDir 'activity-graph.svg'), $g.ToString(), (New-Object Text.UTF8Encoding $false))
+Save-Card 'activity-graph' $g.ToString()
 # ---------- Streak card ----------
 $days = @($all | ForEach-Object { [pscustomobject]@{ d = [datetime]$_.date; c = $_.contributionCount } })
 $firstActive = ($days | Where-Object { $_.c -gt 0 } | Select-Object -First 1).d
@@ -158,6 +168,6 @@ $st = @"
 </g>
 </svg>
 "@
-[IO.File]::WriteAllText((Join-Path $OutDir 'streak.svg'), $st, (New-Object Text.UTF8Encoding $false))
+Save-Card 'streak' $st
 "current=$cur ($(Fmt $curS $curE)) longest=$best ($(Fmt $bestS $bestE))"
 "stars=$stars repos=$repos commits=$commits prs=$prs issues=$issues total=$total activeDays=$activeDays graphMax=$max"

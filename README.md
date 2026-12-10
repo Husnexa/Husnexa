@@ -7,11 +7,20 @@ I take products from the first idea to a polished release, covering design, deve
 ### 📈 Statistics
 
 <p>
-  <img src="assets/stats/stats.svg" width="49%" alt="GitHub stats">
-  <img src="assets/stats/streak.svg" width="49%" alt="Contribution streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/stats.svg">
+    <img src="assets/stats/stats-light.svg" width="49%" alt="GitHub stats">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/streak.svg">
+    <img src="assets/stats/streak-light.svg" width="49%" alt="Contribution streak">
+  </picture>
 </p>
 <p>
-  <img src="assets/stats/activity-graph.svg" width="98.5%" alt="Contribution graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats/activity-graph.svg">
+    <img src="assets/stats/activity-graph-light.svg" width="98.5%" alt="Contribution graph">
+  </picture>
 </p>
 
 ### 🖥️ Windows apps
