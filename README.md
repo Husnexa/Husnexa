@@ -32,6 +32,10 @@ Independent developer building practical Windows and Android apps with clean, ea
 
 <img src="assets/icons/net-control-android.png" width="24" align="center"> &nbsp;[**Net Control for Android**](https://github.com/Husnexa/Husnexa-Net-Control-Android) &nbsp;Control your modem from your phone &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/Husnexa-Net-Control-Android?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/Husnexa-Net-Control-Android/stargazers)
 
+### 🧩 Developer tools
+
+<img src="assets/icons/pc-gauge.png" width="24" align="center"> &nbsp;[**PC Gauge**](https://github.com/Husnexa/husnexa-pc-gauge) &nbsp;Usage limits and live PC gauges for Claude Code &nbsp;[![Stars](https://img.shields.io/github/stars/Husnexa/husnexa-pc-gauge?style=flat&label=%E2%98%85&color=c69026)](https://github.com/Husnexa/husnexa-pc-gauge/stargazers)
+
 ---
 
 <div align="center">
