@@ -41,7 +41,7 @@ I take products from the first idea to a polished release, covering design, deve
 
 ### 🧩 Developer tools
 
-<img src="assets/icons/pc-gauge.png" width="24" align="center"> &nbsp;[**PC Gauge**](https://github.com/Husnexa/husnexa-pc-gauge) &nbsp;Usage limits and live PC gauges for Claude Code
+<img src="assets/icons/pc-gauge.png" width="24" align="center"> &nbsp;[**Claude PC Gauge**](https://github.com/Husnexa/claude-pc-gauge) &nbsp;Usage limits and live PC gauges for Claude Code
 
 ### 📱 Android apps
 
