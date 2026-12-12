@@ -10,16 +10,16 @@
 <line x1="155.5" y1="28" x2="155.5" y2="170" stroke="#d0d7de" stroke-opacity=".6"/>
 <line x1="311.5" y1="28" x2="311.5" y2="170" stroke="#d0d7de" stroke-opacity=".6"/>
 <g text-anchor="middle">
-<text x="78" y="80" class="n">282</text>
+<text x="78" y="80" class="n">338</text>
 <text x="78" y="118" class="l">Total Contributions</text>
-<text x="78" y="142" class="dt">Sep 29 - Dec 11 - Present</text>
+<text x="78" y="142" class="dt">Sep 29 - Dec 12 - Present</text>
 <circle cx="233.5" cy="71" r="40" fill="none" stroke="#8250df" stroke-width="5"/>
 <path d="M233.5 20 c6 7 9 12 4 19 c-2 -4 -5 -6 -8 -6 c3 -5 3 -9 4 -13z" fill="#8250df" stroke="#ffffff" stroke-width="3"/>
-<text x="233.5" y="81" class="c">7</text>
+<text x="233.5" y="81" class="c">8</text>
 <text x="233.5" y="138" class="lc">Current Streak</text>
-<text x="233.5" y="160" class="dt">Dec 5 - Dec 11</text>
-<text x="389" y="80" class="n">7</text>
+<text x="233.5" y="160" class="dt">Dec 5 - Dec 12</text>
+<text x="389" y="80" class="n">8</text>
 <text x="389" y="118" class="l">Longest Streak</text>
-<text x="389" y="142" class="dt">Dec 5 - Dec 11</text>
+<text x="389" y="142" class="dt">Dec 5 - Dec 12</text>
 </g>
 </svg>
