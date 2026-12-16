@@ -35,7 +35,7 @@ I take products from the first idea to a polished release, covering design, deve
 
 <img src="assets/icons/net-control.png" width="24" align="center"> &nbsp;[**Net Control**](https://github.com/Husnexa/Husnexa-Net-Control) &nbsp;Block or speed-limit devices on your modem
 
-<img src="assets/icons/share-shield.png" width="24" align="center"> &nbsp;[**Share Shield**](https://github.com/Husnexa/HusnexaShareShield) &nbsp;Hide private apps during screen sharing
+<img src="assets/icons/share-shield.png" width="24" align="center"> &nbsp;[**Share Shield**](https://github.com/Husnexa/Husnexa-Share-Shield) &nbsp;Hide private apps during screen sharing
 
 <img src="assets/icons/clip-voice.png" width="24" align="center"> &nbsp;[**Clip Voice**](https://github.com/Husnexa/husnexa-clip-voice) &nbsp;Video to audio, noise removal and subtitles
 
