@@ -128,6 +128,59 @@ $from = $pts[0].d.ToString('d MMM'); $to = $pts[-1].d.ToString('d MMM yyyy')
 [void]$g.Append("<text x=`"$($L+$pw/2)`" y=`"$($H-18)`" text-anchor=`"middle`" class=`"lb`">Days ($from - $to)</text>")
 [void]$g.Append("<text transform=`"translate(22,$($T+$ph/2)) rotate(-90)`" text-anchor=`"middle`" class=`"lb`">Contributions</text></svg>")
 Save-Card 'activity-graph' $g.ToString()
+# ---------- Profile graph (last 31 days, desktop and phone size, dark and light) ----------
+$ProfileDir = Join-Path $OutDir '../profile'
+New-Item -ItemType Directory -Force $ProfileDir | Out-Null
+$sum = ($last | Measure-Object contributionCount -Sum).Sum
+$themes = @{
+  dark  = @{ bg = '#0a1330'; bg2 = '#0d2a82'; edge = '#1d3a86'; fg = '#f0f6fc'; mu = '#a9bbdf'; line = '#4aa8ff'; line2 = '#7fe3ff'; grid = '#7fa6ff' }
+  light = @{ bg = '#f6f9ff'; bg2 = '#dfeaff'; edge = '#c9d8f5'; fg = '#1f2328'; mu = '#566274'; line = '#1f5cf0'; line2 = '#1594e8'; grid = '#1f5cf0' }
+}
+$sizes = @{ '' = @{ W = 831; H = 236; every = 3; fs = 13; hs = 17 }; '-phone' = @{ W = 400; H = 230; every = 6; fs = 14; hs = 17 } }
+foreach ($sz in $sizes.Keys) {
+  $W = $sizes[$sz].W; $H = $sizes[$sz].H; $fs = $sizes[$sz].fs
+  $L = 46; $R = 38; $T = 70; $B = 38; $pw = $W - $L - $R; $ph = $H - $T - $B
+  $gs = @(5, 10, 15, 20, 25, 30, 40, 50, 75, 100, 150, 200, 300, 500, 1000 | Where-Object { $_ * 3 -ge $max })[0]
+  if (-not $gs) { $gs = [math]::Ceiling($max / 3) }
+  $gt = $gs * 3
+  $q = for ($i = 0; $i -lt $n; $i++) {
+    [pscustomobject]@{ x = [math]::Round($L + $pw * $i / ($n - 1), 1); y = [math]::Round($T + $ph - $ph * $last[$i].contributionCount / $gt, 1); c = $last[$i].contributionCount; d = [datetime]$last[$i].date }
+  }
+  $ln = Get-Path $q
+  $ar = "$ln L$($q[-1].x),$($T+$ph) L$($q[0].x),$($T+$ph) Z"
+  $pk = $q | Sort-Object c -Descending | Select-Object -First 1
+  foreach ($th in $themes.Keys) {
+    $c = $themes[$th]
+    $o = New-Object Text.StringBuilder
+    [void]$o.Append(@"
+<svg xmlns="http://www.w3.org/2000/svg" width="$W" height="$H" viewBox="0 0 $W $H" role="img" aria-label="$sum contributions in the last 31 days">
+<style>
+text{font-family:'Segoe UI',-apple-system,Ubuntu,Roboto,Helvetica,Arial,sans-serif;font-size:${fs}px;fill:$($c.mu)}
+.h{font-size:$($sizes[$sz].hs)px;font-weight:600;fill:$($c.fg)}
+.l{stroke-dasharray:1;animation:d 2.4s ease-out both}
+.a{animation:f 1.2s 1.4s ease-out both}
+@keyframes d{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes f{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.l,.a{animation:none}}
+</style>
+<defs>
+<radialGradient id="b" cx=".8" cy=".2" r=".9"><stop offset="0" stop-color="$($c.bg2)"/><stop offset="1" stop-color="$($c.bg)"/></radialGradient>
+<linearGradient id="s"><stop offset="0" stop-color="$($c.line)"/><stop offset="1" stop-color="$($c.line2)"/></linearGradient>
+<linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="$($c.line)" stop-opacity=".42"/><stop offset="1" stop-color="$($c.line)" stop-opacity="0"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="$($W-1)" height="$($H-1)" rx="13" fill="url(#b)" stroke="$($c.edge)"/>
+<text x="20" y="33" class="h">Contributions</text><text x="$($W-20)" y="33" text-anchor="end">$sum in the last 31 days</text>
+"@)
+    for ($v = 0; $v -le $gt; $v += $gs) {
+      $yy = [math]::Round($T + $ph - $ph * $v / $gt, 1)
+      [void]$o.Append("<line x1=`"$L`" x2=`"$($L+$pw)`" y1=`"$yy`" y2=`"$yy`" stroke=`"$($c.grid)`" stroke-opacity=`".16`"/><text x=`"$($L-10)`" y=`"$($yy+4)`" text-anchor=`"end`">$v</text>")
+    }
+    for ($i = $n - 1; $i -ge 0; $i -= $sizes[$sz].every) { [void]$o.Append("<text x=`"$($q[$i].x)`" y=`"$($H-14)`" text-anchor=`"middle`">$($q[$i].d.ToString('d MMM'))</text>") }
+    [void]$o.Append("<path class=`"a`" d=`"$ar`" fill=`"url(#g)`"/><path class=`"l`" pathLength=`"1`" d=`"$ln`" fill=`"none`" stroke=`"url(#s)`" stroke-width=`"2.8`" stroke-linecap=`"round`" stroke-linejoin=`"round`"/>")
+    [void]$o.Append("<g class=`"a`"><circle cx=`"$($pk.x)`" cy=`"$($pk.y)`" r=`"5`" fill=`"$($c.bg)`" stroke=`"$($c.line2)`" stroke-width=`"2.6`"/><text x=`"$($pk.x)`" y=`"$($pk.y-11)`" text-anchor=`"middle`" style=`"font-weight:600;fill:$($c.fg)`">$($pk.c)</text></g></svg>")
+    [IO.File]::WriteAllText((Join-Path $ProfileDir "graph$sz-$th.svg"), $o.ToString(), (New-Object Text.UTF8Encoding $false))
+  }
+}
 # ---------- Streak card ----------
 $days = @($all | ForEach-Object { [pscustomobject]@{ d = [datetime]$_.date; c = $_.contributionCount } })
 $firstActive = ($days | Where-Object { $_.c -gt 0 } | Select-Object -First 1).d
