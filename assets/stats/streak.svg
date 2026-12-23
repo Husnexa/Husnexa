@@ -10,7 +10,7 @@
 <line x1="155.5" y1="28" x2="155.5" y2="170" stroke="#e4e2e2" stroke-opacity=".6"/>
 <line x1="311.5" y1="28" x2="311.5" y2="170" stroke="#e4e2e2" stroke-opacity=".6"/>
 <g text-anchor="middle">
-<text x="78" y="80" class="n">692</text>
+<text x="78" y="80" class="n">704</text>
 <text x="78" y="118" class="l">Total Contributions</text>
 <text x="78" y="142" class="dt">Sep 29 - Dec 23 - Present</text>
 <circle cx="233.5" cy="71" r="40" fill="none" stroke="#bf91f3" stroke-width="5"/>
