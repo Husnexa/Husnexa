@@ -27,6 +27,8 @@ I take products from the first idea to a polished release, covering design, deve
 
 <img src="assets/icons/live-gauge.png" width="24" align="center"> &nbsp;[**Live Gauge**](https://github.com/Husnexa/Husnexa-Live-Gauge) &nbsp;System monitor with a taskbar widget
 
+<img src="assets/icons/disk.png" width="24" align="center"> &nbsp;[**Disk**](https://github.com/Husnexa/Husnexa-Disk) &nbsp;See what fills your drive and clean it safely
+
 <img src="assets/icons/captionit.png" width="24" align="center"> &nbsp;[**CaptionIt**](https://github.com/Husnexa/husnexa-captionit) &nbsp;Urdu, Punjabi and Arabic captions
 
 <img src="assets/icons/media-downloader.png" width="24" align="center"> &nbsp;[**Media Downloader**](https://github.com/Husnexa/Husnexa-Media-Downloader) &nbsp;Video and audio downloader
