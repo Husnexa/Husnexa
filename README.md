@@ -9,9 +9,12 @@
 
 I take desktop and mobile products from the first idea to a polished release: design, development, testing and distribution.
 
+**Built with:** C# and .NET (WPF) for Windows, Kotlin for Android, Python, TypeScript, and Flutter with Rust.<br>
+**Questions or work:** [support@husnexa.pk](mailto:support@husnexa.pk) · [husnexa.pk](https://husnexa.pk)
+
 <p>
 <a href="https://github.com/Husnexa/Husnexa-Live-Gauge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/live-gauge-dark.svg"><img src="assets/profile/live-gauge-light.svg" width="405" alt="Live Gauge: System monitor with a taskbar widget"></picture></a>
-<a href="https://github.com/Husnexa/Husnexa-Disk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/disk-dark.svg"><img src="assets/profile/disk-light.svg" width="405" alt="Disk Cleaner: Find what fills your PC and clean it safely"></picture></a>
+<a href="https://github.com/Husnexa/Husnexa-Disk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/disk-dark.svg"><img src="assets/profile/disk-light.svg" width="405" alt="Husnexa Disk: Find what fills your PC and clean it safely"></picture></a>
 <a href="https://github.com/Husnexa/Who-Did-That"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/who-did-that-dark.svg"><img src="assets/profile/who-did-that-light.svg" width="405" alt="Who Did That: See which program made that sound or popup"></picture></a>
 <a href="https://github.com/Husnexa/Husnexa-Share-Shield"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/share-shield-dark.svg"><img src="assets/profile/share-shield-light.svg" width="405" alt="Share Shield: Hide private apps during screen sharing"></picture></a>
 <a href="https://github.com/Husnexa/Ad-Blocker-Porn-Blocker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/ad-blocker-dark.svg"><img src="assets/profile/ad-blocker-light.svg" width="405" alt="Ad Blocker &amp; Porn Blocker: Block ads and adult sites on the whole PC"></picture></a>
@@ -31,7 +34,7 @@ I take desktop and mobile products from the first idea to a polished release: de
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/numbers-1-dark.svg"><img src="assets/profile/numbers-1-light.svg" width="405" alt="17 apps published, 82 releases shipped"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/numbers-1-dark.svg"><img src="assets/profile/numbers-1-light.svg" width="405" alt="18 apps published, 83 releases shipped"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/profile/numbers-2-dark.svg"><img src="assets/profile/numbers-2-light.svg" width="405" alt="1,000+ websites supported, 100% free and open source"></picture>
 </p>
 

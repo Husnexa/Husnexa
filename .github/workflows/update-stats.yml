@@ -26,7 +26,7 @@ jobs:
 
       - name: Commit if changed
         run: |
-          git add assets/stats assets/profile
+          git add README.md assets/profile
           if git diff --cached --quiet; then
             echo "Stats unchanged."
             exit 0
