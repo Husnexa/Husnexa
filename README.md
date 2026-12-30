@@ -2,6 +2,8 @@
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/profile/header.png">
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile/header-wide.png">
+    <source type="image/avif" media="(max-width: 600px)" srcset="assets/profile/header.avif">
+    <source type="image/avif" srcset="assets/profile/header-wide.avif">
     <source media="(max-width: 600px)" srcset="assets/profile/header.webp">
     <img src="assets/profile/header-wide.webp" width="100%" alt="Apps for Windows and Android by Husnexa, shown one after another on a laptop and a phone">
   </picture>
