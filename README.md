@@ -37,7 +37,7 @@ I take desktop and mobile products from the first idea to a polished release: de
 </p>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-1-dark.svg"><img src="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-1-light.svg" width="405" alt="19 apps published, 113 releases shipped"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-1-dark.svg"><img src="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-1-light.svg" width="405" alt="19 apps published, 114 releases shipped"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-2-dark.svg"><img src="https://raw.githubusercontent.com/Husnexa/Husnexa/main/assets/profile/numbers-2-light.svg" width="405" alt="1,000+ websites supported, 100% free and open source"></picture>
 </p>
 
